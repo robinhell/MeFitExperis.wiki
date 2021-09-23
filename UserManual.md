@@ -55,7 +55,7 @@ The user can find a list of previously completed goals on the ```/goals``` page 
 
 ## Programs
 The programs are collections of workouts put together to make creating goals quicker and easier. All programs available to the user can be seen by navigating to the ```/programs``` page by using the hamburger menu in the top left. This will display a page where all available programs will be listed by name, with a subheader noting the type of the program.
-<figure><img src="https://user-images.githubusercontent.com/89830949/134553962-80a91a81-9dd2-4069-9187-1feace2e335d.png alt="" width="700px"><br/><figcaption><i>The menu showing all available programs.</i></figcaption></figure><br/><br/>
+<figure><img src="ManualScreenshots/image.png alt="" width="700px"><br/><figcaption><i>The menu showing all available programs.</i></figcaption></figure><br/><br/>
 The user can then click on the name of a program to see a more detailed view of the program, this detailed page will show the workouts that are a part of the program along with the program's name and level.
 <figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/12programanditsworkouts.jpg?raw=true" alt="" width="700px"><br/><figcaption><i>A selected program showing its workouts.</i></figcaption></figure><br/><br/>
 Each workout in this list can then be clicked to display more information about the specified workout.
