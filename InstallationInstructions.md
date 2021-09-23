@@ -1,4 +1,5 @@
 # Installation Instructions
+## Table of Contents
 - [Installation Instructions](#installation-instructions)
   - [Containers](#containers)
   - [Frontend](#frontend)
