@@ -1,5 +1,7 @@
 # API Documentation
+## Table of Contents
 - [API Documentation](#api-documentation)
+  - [Table of Contents](#table-of-contents)
 - [Controllers](#controllers)
   - [Exercise](#exercise)
     - [GET /exercises](#get-exercises)
