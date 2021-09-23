@@ -39,7 +39,7 @@ Below this, a list of added exercises will be shown. Once the user is happy with
 
 The user can then select the span for which the goal applies by manually typing in the dates or by clicking the calendar button which will bring up a date picker.
 <figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/7manuallyinsertingdate.jpg?raw=true" alt="" width="700px"><br/><figcaption>Choosing the start date manually.</figcaption></figure><br/>
-<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/8usingthecalender.jpg?raw=true" alt="" width="700px"><br/><figcaption>Using the calendar to set a date.</figcaption></figure><br/>
+<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/8usingthecalender.jpg?raw=true" alt="" width="700px"><br/><figcaption>Using the calendar to set a date.</figcaption></figure><br/><br/>
 When the user is happy with the goal they can set it as their current goal by pressing the ```Set Goal``` button. When the goal has been set the user will be redirected to the ```/goals``` page.
 
 ### Updating goal progress
