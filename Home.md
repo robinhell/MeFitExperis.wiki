@@ -3,3 +3,4 @@ Welcome to our wiki! Here you can find documentation on how the application work
 ## Table of Contents
 ### [[User manual|UserManual]]
 ### [[Installation instructions|InstallationInstructions]]
+### [[API Documentation|ApiDocumentation]]
