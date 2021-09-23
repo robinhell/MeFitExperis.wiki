@@ -11,9 +11,10 @@ Both the API server and website runs inside of containers and because of this th
 
 Most cloud providers have container instance resources available which are how the containers were hosted during development, Azure Web Apps to be more precise. The environment in which you run the containers will vary depending on your needs, this should be evaluated before the application is deployed.
 ## Frontend
-The frontend container comes with all dependencies baked in, and should simply start to function when the container has been started and the internal port 80 has been forwarded to an appropriate endpoint. The only configuration needed is that one environment variable needs to be set inside the container. 
+The frontend container comes with all dependencies baked in, and should simply start to function when the container has been started and the internal port 80 has been forwarded to an appropriate endpoint. The only configuration needed is that two environment variables need to be set inside the container. 
 
 ```REACT_APP_SERVER_URL``` specifies the endpoint for the API server with which the website will communicate to gain access to the database and the Keycloak server. This environment variable needs to be set to a valid endpoint on which the API server is running (eg. ```https://somewebsite.reg```).
+```REACT_APP_NODE_ENV``` needs to be set to ```production``` to tell node that it's running in a production environment.
 
 The frontend container is available inside of our registry and can be downloaded using a CRI (Container Runtime Interface) with the URL mefitexperisregistry.azurecr.io/frontend:latest. For instance, with docker, you can run this command to download the container: ```docker pull mefitexperisregistry.azurecr.io/frontend:latest```. This requires you to be authenticated to the registry, contact our support for further instructions and access.
 ## Backend
