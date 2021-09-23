@@ -23,7 +23,7 @@ Goals consist of a number of workouts and are used to track fitness progress. Ea
 <figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/1goalondashboard.jpg?raw=true" alt="" width="700px"><br/><figcaption>The starting dashboard with a set goal.</figcaption></figure><br/>
 ### Creating goals
 A goal can be created when the user does not have a current goal set by navigating to the ```/goals``` either by pressing the ```See goal``` button on the dashboard page or by selecting ```Goals``` in the hamburger menu in the top left.
-<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/3selectprogram.jpg?raw=true" alt="" width="700px"><br/><figcaption>The dashboard when there is no current goal.</figcaption></figure><br/>
+<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/3selectprogram.jpg?raw=true" alt="" width="700px"><br/><figcaption><i>The dashboard when there is no current goal.</i></figcaption></figure><br/><br/>
 The goal page should then notify the user that they have no current goal and display a ```Set goal``` button. After pressing this button the user will be redirected to a new page where a new goal can be created. Several drop downs and text boxes are used to define the new goal.
 
 The ```Select Program``` dropdown allows the user to select a program to base the goal on, this will add all the workouts present in the program to the goal. <figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/3selectprogram.jpg?raw=true" alt="" width="700px"><br/><figcaption>The menu for selecting a program.</figcaption></figure><br/>
