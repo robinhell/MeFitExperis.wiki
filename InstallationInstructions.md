@@ -39,10 +39,10 @@ The backend container is available inside of our registry and can be downloaded 
 ## Keycloak
 MeFit uses a Keycloak server to authenticate users and store privacy senitive user information. Because of this the application requires a Keycloak server to function correctly. This server can also be run as a container on any machine or cloud resource that supports it.
 
-The Keycloak server should have a new realm created for the application, along with a new client used by the API server. The admin-cli client in the master realm also needs to be configured to to allow for ```Direct Acess Grants```, which can be enabled in the ```Clients ---> admin-cli``` section in the realm configuration on the Keycloak server administration page.
+The Keycloak server should have a new realm created for the application, along with a new client used by the API server. The admin-cli client in the master realm also needs to be configured to allow for ```Direct Acess Grants```, which can be enabled in the ```Clients ---> admin-cli``` section in the realm configuration on the Keycloak server administration page.
 
 Keycloak can be downloaded here: https://www.keycloak.org/downloads. The version used by MeFit is Keycloak 15.02
 ## Database
 MeFit uses a Microsoft SQL server to persist data. The API server makes use of Entity Framework which means that any instance of the API server needs to have access to a instance of Microsoft SQL server. The database also need to be initilized with a schema matching the one below. Setting up security and backups are up to the operators discretion, depending on the needs of thier business.
 
-![Database Diagram](/images/meFitDB_Model.jpeg)
+![Database Diagram](https://github.com/RobinHellgren/MeFitExperis/blob/main/meFitDB_Model.jpeg)
