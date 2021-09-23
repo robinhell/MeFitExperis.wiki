@@ -45,4 +45,4 @@ Keycloak can be downloaded here: https://www.keycloak.org/downloads. The version
 ## Database
 MeFit uses a Microsoft SQL server to persist data. The API server makes use of Entity Framework which means that any instance of the API server needs to have access to a instance of Microsoft SQL server. The database also need to be initilized with a schema matching the one below. Setting up security and backups are up to the operators discretion, depending on the needs of thier business.
 
-![Database Diagram](/meFitDB_Model.jpeg)
+![Database Diagram](/images/meFitDB_Model.jpeg)
