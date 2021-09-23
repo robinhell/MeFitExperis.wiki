@@ -20,7 +20,7 @@ MeFit is aimed at users who want to organize their workouts by setting and track
 
 ## Goals
 Goals consist of a number of workouts and are used to track fitness progress. Each workout is completed separately in the list of goals presented on the goals page ```/goals``` 
-<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/b8aaff37f8f88f8a213fb5dcaa11b3462e7a2abb/ManualScreenshots/1goalondashboard.png" alt="" width="700px"><br/><figcaption><i>The starting dashboard with a set goal.</i></figcaption></figure><br/><br/>
+<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/e6ce3ba87d31a53c6a7bbbb6590ef78fd39d2390/ManualScreenshots/dashboardwithagoal.png" alt="" width="700px"><br/><figcaption><i>The starting dashboard with a set goal.</i></figcaption></figure><br/><br/>
 ### Creating goals
 A goal can be created when the user does not have a current goal set by navigating to the ```/goals``` either by pressing the ```See goal``` button on the dashboard page or by selecting ```Goals``` in the hamburger menu in the top left.
 <figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/fc0e56e7fef212b0ea3c17174faea0df5999770f/ManualScreenshots/dashboardwithoutgoal.png" alt="" width="700px"><br/><figcaption><i>The dashboard when there is no current goal.</i></figcaption></figure><br/><br/>
