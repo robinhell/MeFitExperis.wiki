@@ -20,7 +20,7 @@ MeFit is aimed at users who want to organize their workouts by setting and track
 
 ## Goals
 Goals consist of a number of workouts and are used to track fitness progress. Each workout is completed separately in the list of goals presented on the goals page ```/goals``` 
-<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/1goalondashboard.jpg?raw=true" alt="" width="700px"><br/><figcaption><i>The starting dashboard with a set goal.</i></figcaption></figure><br/><br/>
+<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/b8aaff37f8f88f8a213fb5dcaa11b3462e7a2abb/ManualScreenshots/1goalondashboard.png" alt="" width="700px"><br/><figcaption><i>The starting dashboard with a set goal.</i></figcaption></figure><br/><br/>
 ### Creating goals
 A goal can be created when the user does not have a current goal set by navigating to the ```/goals``` either by pressing the ```See goal``` button on the dashboard page or by selecting ```Goals``` in the hamburger menu in the top left.
 <figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/3selectprogram.jpg?raw=true" alt="" width="700px"><br/><figcaption><i>The dashboard when there is no current goal.</i></figcaption></figure><br/><br/>
@@ -55,20 +55,20 @@ The user can find a list of previously completed goals on the ```/goals``` page 
 
 ## Programs
 The programs are collections of workouts put together to make creating goals quicker and easier. All programs available to the user can be seen by navigating to the ```/programs``` page by using the hamburger menu in the top left. This will display a page where all available programs will be listed by name, with a subheader noting the type of the program.
-<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/image.png" alt="" width="700px"><br/><figcaption><i>The menu showing all available programs.</i></figcaption></figure><br/><br/>
+<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/5c07b6eba206522fc23a1b1c5123578c7e7dc68e/ManualScreenshots/11listofavailableprograms.jpg" alt="" width="700px"><br/><figcaption><i>The menu showing all available programs.</i></figcaption></figure><br/><br/>
 The user can then click on the name of a program to see a more detailed view of the program, this detailed page will show the workouts that are a part of the program along with the program's name and level.
-<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/5c07b6eba206522fc23a1b1c5123578c7e7dc68e/ManualScreenshots/image.png" alt="" width="700px"><br/><figcaption><i>A selected program showing its workouts.</i></figcaption></figure><br/><br/>
+<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/b8aaff37f8f88f8a213fb5dcaa11b3462e7a2abb/ManualScreenshots/12programanditsworkouts.png" alt="" width="700px"><br/><figcaption><i>A selected program showing its workouts.</i></figcaption></figure><br/><br/>
 Each workout in this list can then be clicked to display more information about the specified workout.
 
 ## Workouts
 Workouts are collections of exercises along with a number of repetitions. The user can see a full list of available workouts by navigating to the ```/workouts``` page by selecting the ```Workouts``` item in the hamburger menu in the top left. 
 
 This will take the user to a page displaying a list of all workouts, what exercises are a part of each workout and what programs the workout is a part of. 
-<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/13listofworkouts.jpg?raw=true" alt="" width="700px"><br/><figcaption><i>The list of all available workouts.</i></figcaption></figure><br/><br/>
+<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/b8aaff37f8f88f8a213fb5dcaa11b3462e7a2abb/ManualScreenshots/13listofworkouts.png" alt="" width="700px"><br/><figcaption><i>The list of all available workouts.</i></figcaption></figure><br/><br/>
 The user can then click on both the name of the exercises and the programs to be taken to a more detailed view of each.
 
 The name of each workout can also be clicked, which will take the user to a more detailed view of the workout.
-<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/14detailedviewofworkout.jpg?raw=true" alt="" width="700px"><br/><figcaption><i>The detailed view of the selected workout.</i></figcaption></figure><br/><br/>
+<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/b8aaff37f8f88f8a213fb5dcaa11b3462e7a2abb/ManualScreenshots/14detailedviewofworkout.png" alt="" width="700px"><br/><figcaption><i>The detailed view of the selected workout.</i></figcaption></figure><br/><br/>
 
 ## Exercises
 Exercises describe just that, exercises. The user can make use of these to track what they should be doing during their workouts, with instructions being present in the description of each exercise, along with an image showing the exercise. 
@@ -78,7 +78,7 @@ A list of exercises can be found by navigating to the ```/exercises``` page by u
 The larger text in the bar below the image shows the name of the exercise while the subheader shows the target muscle group of the exercise. 
 
 The user can then click on these bars to be taken to a more detailed description of the exercise. This page shows the name, target muscle group, and a short description of the exercise. There is also an image showing the exercise being executed.
-<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/16detailedexerciseview.jpg?raw=true" alt="" width="700px"><br/><figcaption><i>The page of the selected exercise showing its details.</i></figcaption></figure><br/><br/>
+<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/b8aaff37f8f88f8a213fb5dcaa11b3462e7a2abb/ManualScreenshots/16detailedexerciseview.png" alt="" width="700px"><br/><figcaption><i>The page of the selected exercise showing its details.</i></figcaption></figure><br/><br/>
 
 ## User accounts
 A user needs an account to use the application and will be denied access to most of the resources if they are not logged in. The account consists of a username and password used to log in as well as some personal information about the user. The user registers their first name, last name, and email when they register a new account but has to manually update their profile to enter their weight, height, medical conditions, and disabilities. 
@@ -86,7 +86,7 @@ A user needs an account to use the application and will be denied access to most
 The user will be automatically redirected to the login page when they navigate to the website or any of the subpages. This page will prompt the user for their username and password, and if entered correctly will log them in and redirect them to the dashboard.
 ### Registering a new account
 If the user does not have an account already, they can register a new one by clicking on the registration link below the login form. this will take them to the registration page where they are prompted for some information. 
-<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/17registernewuser.jpg?raw=true" alt="" width="700px"><br/><figcaption><i>The registration page.</i></figcaption></figure><br/><br/>
+<figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/b8aaff37f8f88f8a213fb5dcaa11b3462e7a2abb/ManualScreenshots/17registernewuser.png" alt="" width="700px"><br/><figcaption><i>The registration page.</i></figcaption></figure><br/><br/>
 
 Here the user has to write a first and last name, all containing only letters. Next they need to put in an email address in the format of "x@x.x". After that they have to specify a username that can contain letters and/or numbers. Finally they have to put in a password and confirm it correctly.
 
