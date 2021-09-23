@@ -207,6 +207,7 @@
       - [Description](#description-45)
       - [Structure](#structure-18)
 # Controllers
+***
 ## Exercise
 ***
 ### GET /exercises
@@ -289,6 +290,7 @@ Input: none
 Output: none
 ***
 ## Goal
+***
 ### GET /goals
 #### Description
 Gets the currently active goal of the token bearer from the database
@@ -371,6 +373,7 @@ Input: none
 Output: [UserProfileGoalDTO](#userprofilegoaldto)
 ***
 ## Profile
+***
 ### POST /user
 #### Description
 Register a new user to the application and creates a profile for them in the database
