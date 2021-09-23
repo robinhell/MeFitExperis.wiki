@@ -88,7 +88,7 @@ The user will be automatically redirected to the login page when they navigate t
 If the user does not have an account already, they can register a new one by clicking on the registration link below the login form. this will take them to the registration page where they are prompted for some information. 
 <figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/17registernewuser.jpg?raw=true" alt="" width="700px"><br/><figcaption><i>The registration page.</i></figcaption></figure><br/><br/>
 
-!----INPUT VALIDATION----!
+Here the user has to write a first and last name, all containing only letters. Next they need to put in an email address in the format of "x@x.x". After that they have to specify a username that can contain letters and/or numbers. Finally they have to put in a password and confirm it correctly.
 
 After the user has entered all the information they can click on the ```SIGN UP``` button which will register their new account and log them in.
 
@@ -96,8 +96,7 @@ After the user has entered all the information they can click on the ```SIGN UP`
 The user can update their personal information by clicking on their name in the navigation bar on the top of the website. This will take them to their profile page where they can view their information and update it. This is done by pressing the ```Edit information``` button and then editing the fields on the page. 
 <figure><img src="https://github.com/RobinHellgren/MeFitExperis/blob/main/ManualScreenshots/19editingonprofilepage.jpg?raw=true" alt="" width="700px"><br/><figcaption><i>The profile page where the user can edit their information.</i></figcaption></figure><br/><br/>
 
-!-----INPUT VALIDATION-------!
-
+Here the first and last name has to be all letters, the email in the x@x.x format. The input for weight, height and fitness level is all put in with numbers.
 Once they're done editing their information they simply press the ```Save changes``` button to save it.
 
 ### Logging out
